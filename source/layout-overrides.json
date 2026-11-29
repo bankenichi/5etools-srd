@@ -6,7 +6,6 @@
   "orientation": "portrait",
   "expected_card_delta": 6,
   "expected_total_cards": 1616,
-  "source_baseline": "candidate-20",
   "records": [
     {
       "file": "data/bestiary/bestiary-srd521.json",
